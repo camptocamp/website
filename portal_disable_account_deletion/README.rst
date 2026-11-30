@@ -36,8 +36,12 @@ Portal users can no longer delete their own account. The "Delete
 Account" section is removed from the "Connection & Security" page, and
 the route that deletes the account returns a "Page not found" error.
 
+|The "Delete Account" section this module hides|
+
 Users who want their account deleted have to ask the company, which can
 then archive or delete the user from the backend.
+
+.. |The "Delete Account" section this module hides| image:: https://raw.githubusercontent.com/OCA/website/19.0/portal_disable_account_deletion/static/description/delete_account.png
 
 **Table of contents**
 
